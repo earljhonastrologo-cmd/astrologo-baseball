@@ -1,0 +1,78 @@
+
+body {
+  background-image: url(astro.jpeg);
+  background-repeat: no-repeat;
+  background-size:cover;
+  background-position: center;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+
+nav {
+  background-color: #2ac26e;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 0 15px;
+}
+
+nav a:hover {
+  color: #5e6d66;
+  border-bottom: 2px solid white;
+}
+
+
+h1 {
+  text-align: center;
+  color:#ededed;
+  text-shadow: 1px 1px 2px #00000020;
+  margin-top: 20px;
+}
+
+
+
+p {
+  text-align: center;
+  line-height: 1.6;
+  font-size: 18px;
+  margin: 15px 50px;
+  color: #ededed;
+}
+
+
+img {
+  display: block;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+
+footer {
+  text-align: center;
+  font-size: 14px;
+  color: #999;
+  margin: 20px 0;
+}
